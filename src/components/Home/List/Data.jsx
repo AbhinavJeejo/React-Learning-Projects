@@ -1,0 +1,22 @@
+export const data =[{
+    id:1,
+    name:"Abhinav",
+    age:20,
+    image:"https://images.generated.photos/Yif9IVy6m7pV1dKIXm1dKQ7lZsogbHVCN-7SkQ3yz8M/rs:fit:256:256/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/MDM3NjU4LmpwZw.jpg"
+},
+{
+    id:2,
+    name:"Nessyeee",
+    age:21,
+    image:"https://images.generated.photos/nm4SKxiI54HHQqHJi0L-bSNPbgg2pZpAKY3h-fH1LZ8/rs:fit:256:256/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/NDc4NzEyLmpwZw.jpg"
+},{
+    id:3,
+    name:"Sanju",
+    age:21,
+    image:"https://images.generated.photos/tBc0lLQ_oGxkzUtUaN6kDhkNsupKp3IDaSSePjb8v6I/rs:fit:256:256/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/NDE2NzU3LmpwZw.jpg"
+},{
+    id:4,
+    name:"Adwaith",
+    age:22,
+    image:"https://images.generated.photos/2YJl5HkuavNwZ2awo4nFXWKU2Q2F2gbwZHQ0zt0mcCY/rs:fit:256:256/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/ODc2NzYyLmpwZw.jpg"
+}]
